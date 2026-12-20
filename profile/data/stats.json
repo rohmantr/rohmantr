@@ -23,7 +23,7 @@
     },
     {
       "year": 2026,
-      "count": 245
+      "count": 250
     }
   ],
   "oss": {
@@ -54,17 +54,17 @@
   "followers": 1,
   "following": 1,
   "allTime": {
-    "contributions": 413,
-    "commits": 524,
-    "prs": 122,
+    "contributions": 418,
+    "commits": 528,
+    "prs": 123,
     "issues": 2,
     "reviews": 0,
     "restricted": 0
   },
   "recent": {
-    "contributions": 299,
-    "commits": 221,
-    "prs": 65,
+    "contributions": 304,
+    "commits": 225,
+    "prs": 66,
     "issues": 1,
     "reviews": 0,
     "restricted": 0,
@@ -1891,13 +1891,13 @@
       },
       {
         "date": "2026-12-20",
-        "contributionCount": 5,
+        "contributionCount": 10,
         "weekday": 0
       }
     ],
     "languageWeights": [
       {
-        "weight": 57,
+        "weight": 61,
         "edges": [
           {
             "size": 109493,
