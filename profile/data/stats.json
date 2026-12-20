@@ -26,22 +26,12 @@
       "count": 250
     }
   ],
-  "oss": {
-    "opened": 1,
-    "merged": 1,
-    "repoCount": 1,
-    "top": [
-      {
-        "name": "firstcontributions/first-contributions",
-        "url": "https://github.com/firstcontributions/first-contributions",
-        "owner": "firstcontributions",
-        "prs": 1,
-        "merged": 1
-      }
-    ],
-    "orgs": [
-      "firstcontributions"
-    ]
+  "prs": {
+    "opened": 380,
+    "merged": 380,
+    "publicOpened": 67,
+    "privateOpened": 313,
+    "repoCount": 20
   },
   "wakatime": null,
   "latestRepo": {
@@ -2078,9 +2068,9 @@
     ]
   },
   "repos": {
-    "total": 30,
+    "total": 61,
     "public": 30,
-    "private": 0,
+    "private": 31,
     "stars": 24,
     "forks": 0,
     "publicLanguages": [

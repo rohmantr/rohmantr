@@ -38,7 +38,7 @@ if (OFFLINE) {
     snapshot = await collect(profile);
     const prev = await readSnapshot();
     if (snapshot.posts === null) snapshot.posts = prev?.posts ?? []; // blog failed: keep cached posts
-    for (const k of ["yearly", "oss", "wakatime"]) if (snapshot[k] == null) snapshot[k] = prev?.[k] ?? null; // non-fatal parts
+    for (const k of ["yearly", "prs", "wakatime"]) if (snapshot[k] == null) snapshot[k] = prev?.[k] ?? null; // non-fatal parts
     await writeFile(SNAPSHOT, JSON.stringify(snapshot, null, 2) + "\n");
   } catch (err) {
     console.error(`Fetch failed: ${err.message}`);

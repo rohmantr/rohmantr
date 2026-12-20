@@ -1,6 +1,6 @@
 // Collects a normalized stats snapshot from the GitHub GraphQL API + blog posts from ilramdhan.dev.
 import { graphql, fetchWithRetry } from "./client.mjs";
-import { USER_META, CONTRIB_YEAR, CONTRIB_RECENT, REPOS_PAGE, REPO_META, CONTRIB_TOTAL, OSS_PRS } from "./queries.mjs";
+import { USER_META, CONTRIB_YEAR, CONTRIB_RECENT, REPOS_PAGE, REPO_META, CONTRIB_TOTAL, TOTAL_PRS } from "./queries.mjs";
 
 const iso = (d) => d.toISOString();
 
@@ -124,13 +124,13 @@ export async function collect(profile) {
   }
 
   const yearly = await nonFatal("yearly totals", () => collectYearly(login, createdAt, now));
-  const oss = await nonFatal("open source PRs", () => collectOss(login));
+  const prs = await nonFatal("pull requests", () => collectPrs(login));
   const wakatime = profile.wakatime?.user ? await nonFatal("wakatime", () => collectWakatime(profile.wakatime.user)) : null;
 
   return {
     login,
     yearly,
-    oss,
+    prs,
     wakatime,
     latestRepo,
     createdAt: meta.createdAt,
@@ -204,28 +204,25 @@ export async function collectYearly(login, createdAt, now) {
   return out;
 }
 
-// PRs in public repos not owned by the user. Private repos are filtered twice (query + isPrivate).
-export async function collectOss(login) {
-  const q = `is:pr author:${login} -user:${login} is:public`;
-  let cursor = null, opened = 0, merged = 0;
-  const repos = new Map();
+// Every PR the user authored: public and private repos, counts only, no repo names.
+export async function collectPrs(login) {
+  const q = `is:pr author:${login}`;
+  let cursor = null, opened = 0, merged = 0, publicOpened = 0, privateOpened = 0;
+  const repos = new Set();
   for (let page = 0; page < 10; page++) { // search API caps at 1000 results
-    const s = (await graphql(OSS_PRS, { q, cursor })).search;
+    const s = (await graphql(TOTAL_PRS, { q, cursor })).search;
     for (const n of s.nodes) {
-      if (!n?.repository || n.repository.isPrivate) continue;
+      if (!n?.repository) continue;
       opened++;
       if (n.merged) merged++;
-      const k = n.repository.nameWithOwner;
-      const r = repos.get(k) || { name: k, url: n.repository.url, owner: n.repository.owner.login, prs: 0, merged: 0 };
-      r.prs++; if (n.merged) r.merged++;
-      repos.set(k, r);
+      if (n.repository.isPrivate) privateOpened++;
+      else publicOpened++;
+      if (n.repository.databaseId) repos.add(n.repository.databaseId);
     }
     if (!s.pageInfo.hasNextPage) break;
     cursor = s.pageInfo.endCursor;
   }
-  const top = [...repos.values()].sort((a, b) => b.prs - a.prs || a.name.localeCompare(b.name));
-  const orgs = [...new Set(top.map((r) => r.owner))];
-  return { opened, merged, repoCount: repos.size, top: top.slice(0, 8), orgs: orgs.slice(0, 6) };
+  return { opened, merged, publicOpened, privateOpened, repoCount: repos.size };
 }
 
 // WakaTime public all-time stats (last_7_days needs auth; all_time does not).

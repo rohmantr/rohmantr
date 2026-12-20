@@ -63,11 +63,12 @@ export const CONTRIB_TOTAL = `query($login:String!,$from:DateTime!,$to:DateTime!
   user(login:$login){contributionsCollection(from:$from,to:$to){contributionCalendar{totalContributions}}}
 }`;
 
-// PRs the user authored in public repos they do not own (open source / collaboration card).
-export const OSS_PRS = `query($q:String!,$cursor:String){
+// Every PR the user authored, public and private repos alike (for the pull-request card).
+// Only aggregate counts are returned; repo names are never collected.
+export const TOTAL_PRS = `query($q:String!,$cursor:String){
   search(query:$q,type:ISSUE,first:100,after:$cursor){
     issueCount
     pageInfo{hasNextPage endCursor}
-    nodes{... on PullRequest{merged repository{nameWithOwner isPrivate url owner{login}}}}
+    nodes{... on PullRequest{merged repository{databaseId isPrivate}}}
   }
 }`;

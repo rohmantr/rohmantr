@@ -45,9 +45,14 @@
   ],
   "education": [
     {
-      "degree": "Bachelor of Informatics in Informatics Engineering / Computer Science, GPA 3.56/4.00",
+      "degree": "Bachelor of Informatics in Informatics Engineering / Computer Science",
       "school": "Universitas Teknologi Yogyakarta",
-      "year": "2021-2025"
+      "year": "2021-2025",
+      "highlights": [
+        "Capstone thesis: mobile-based psychological consultation system",
+        "Multi-tier Redis cache-aside cut database overhead by 60%",
+        "3.56/4.00 cumulative GPA"
+      ]
     }
   ],
   "certifications": [],
@@ -102,7 +107,7 @@
     },
     {
       "label": "LinkedIn",
-      "url": "https://www.linkedin.com/in/ahmad-taufiq-rohman/",
+      "url": "https://www.linkedin.com/in/rohmantr/",
       "icon": "linkedin",
       "handle": "in/ahmad-taufiq-rohman"
     },
@@ -137,12 +142,8 @@
   },
   "now": "Building idempotent payment flows and multi-tenant APIs at Komuri Indonesia Geekgarden.",
   "linkedin": {
-    "experience": "https://www.linkedin.com/in/ahmad-taufiq-rohman/details/experience/",
+    "experience": "https://www.linkedin.com/in/rohmantr/details/experience/",
     "certifications": null
   },
-  "cv": null,
-  "oss": {
-    "exclude": [],
-    "note": "Public repos never shown on the open-source card."
-  }
+  "cv": null
 }

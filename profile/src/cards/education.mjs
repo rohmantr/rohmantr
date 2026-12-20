@@ -1,5 +1,5 @@
 import { text, label, anim, tile, rollNumber, shapes, deco } from "../render/svg.mjs";
-import { truncate, width } from "../render/fonts.mjs";
+import { truncate, width, wrap } from "../render/fonts.mjs";
 import { GROUP, accentText, R } from "../render/theme.mjs";
 import { W } from "./kit.mjs";
 import { ROW_H } from "./experience.mjs";
@@ -19,22 +19,30 @@ function draw(profile, t) {
   const acc = accentText("education", t);
   let b = anim(label(P, P + 14, "Education", { fill: t.muted }), "rise");
   const certs = profile.certifications || [];
-  const rows = profile.education.slice(0, 2);
-  // without certifications the card would be mostly empty: centre the rows instead
-  let y = certs.length ? P + 30 : (h - (rows.length * 72 - 10)) / 2;
   const tw = w - R.pad * 2;
-  rows.forEach((e) => {
-    let c = tile(0, 0, tw, 62, t);
-    c += text(16, 26, truncate(e.school, "semibold", 14, tw - 110), { f: "semibold", size: 14, fill: t.text });
+  let y = P + 30;
+
+  profile.education.slice(0, 2).forEach((e) => {
+    const degree = wrap(e.degree, "regular", 12.5, tw - 32, 2);
+    const hl = (e.highlights || []).slice(0, 3);
+    const th = 54 + degree.length * 18 + hl.length * 20;
+    let c = tile(0, 0, tw, th, t);
+    c += text(16, 26, truncate(e.school, "semibold", 14, tw - 130), { f: "semibold", size: 14, fill: t.text });
     c += text(tw - 16, 26, e.year, { f: "mono", size: 10.5, fill: t.faint, anchor: "end" });
-    c += text(16, 46, truncate(e.degree, "regular", 12, tw - 32), { f: "regular", size: 12, fill: t.muted });
+    degree.forEach((line, j) => (c += text(16, 48 + j * 18, line, { f: "regular", size: 12.5, fill: t.muted })));
+    let by = 58 + degree.length * 18;
+    hl.forEach((s) => {
+      c += `<circle cx="19" cy="${by - 4}" r="1.6" fill="${t.faint}"/>`;
+      c += text(28, by, truncate(s, "regular", 12, tw - 40), { f: "regular", size: 12, fill: t.muted });
+      by += 20;
+    });
     b += anim(c, "rise", R.pad, y);
-    y += 62 + 10;
+    y += th + 10;
   });
 
   // certifications: big count as the card's single accent, list capped at 2 per issuer
   if (certs.length) {
-    y += 18;
+    y += 8;
     const { shown } = capCertifications(certs, 2, 8);
     b += anim(label(P, y + 12, "Certifications", { fill: t.muted }), "rise");
     b += anim(rollNumber(w - P, y + 30, String(certs.length), { size: 52, fill: acc, anchor: "end", delay: 0.4 }), "rise");
