@@ -1,0 +1,128 @@
+{
+  "name": "Ahmad Taufiqurrohman",
+  "handle": "rohmantr",
+  "headline": "Fullstack Engineer",
+  "tagline": "High-throughput APIs, distributed caching, and cloud systems.",
+  "location": "Yogyakarta, Indonesia",
+  "summary": "Fullstack engineer building event-driven backends in Go and NestJS, with a focus on Redis caching, idempotent payment flows, and PostgreSQL data modeling.",
+  "availability": "Open to collaboration",
+  "current": {
+    "role": "Fullstack Engineer",
+    "company": "Geekgarden",
+    "since": "2023-09"
+  },
+  "experience": [
+    {
+      "role": "Fullstack Engineer",
+      "company": "Geekgarden",
+      "start": "2023-09",
+      "end": null,
+      "highlights": [
+        "Idempotent webhook and payment engine with Redis distributed locks",
+        "Spatial backends on NestJS + PostGIS with strict RBAC"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Informatics in Informatics Engineering / Computer Science",
+      "school": "Universitas Teknologi Yogyakarta",
+      "year": "2021-2025"
+    }
+  ],
+  "certifications": [],
+  "projects": [
+    {
+      "name": "saga-pattern",
+      "description": "Go monorepo for an event-driven wallet: double-entry ledger, sagas, transactional outbox, idempotent consumers.",
+      "stack": ["Go", "PostgreSQL", "NATS", "Redis", "MinIO", "Docker"],
+      "repo": "rohmantr/saga-pattern",
+      "url": null
+    },
+    {
+      "name": "Gopsy",
+      "description": "Real-time counseling telehealth microservices with multi-tier Redis caching and sub-ms responses.",
+      "stack": ["Go", "Redis", "PostgreSQL", "Docker"],
+      "repo": "rohmantr/gopsy-backend",
+      "url": null
+    },
+    {
+      "name": "Rug Radar",
+      "description": "AI-powered rug-pull prediction market on Base: Foundry contracts plus a NestJS backend.",
+      "stack": ["TypeScript", "NestJS", "Solidity", "Foundry"],
+      "repo": "rohmantr/guardai-be",
+      "url": null
+    },
+    {
+      "name": "Karcis",
+      "description": "Ticketing backend on NestJS with PostgreSQL and role-based access.",
+      "stack": ["TypeScript", "NestJS", "PostgreSQL"],
+      "repo": "rohmantr/karcis-be",
+      "url": null
+    }
+  ],
+  "skills": {
+    "languages": ["TypeScript", "Go", "JavaScript", "PHP", "Python", "Dart"],
+    "frameworks": ["NestJS", "Laravel", "React", "Next.js", "Express", "Flutter"],
+    "infra": ["Docker", "Kubernetes", "GitHub Actions", "NGINX", "Redis", "NATS", "Linux"],
+    "databases": ["PostgreSQL", "PostGIS", "MySQL", "Redis", "MongoDB"],
+    "tools": ["Git", "GitHub", "VS Code", "Postman", "Figma", "NPM"]
+  },
+  "skillicons": {
+    "dev": "ts,go,nestjs,nodejs,js,php,laravel,react,nextjs,python,dart,flutter,tailwind,prisma",
+    "infra": "docker,kubernetes,githubactions,nginx,redis,linux,git",
+    "tools": "github,vscode,postman,npm,figma"
+  },
+  "socials": [
+    {
+      "label": "Website",
+      "url": "https://rohmantr.dev",
+      "icon": "website",
+      "handle": "rohmantr.dev"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/ahmad-taufiq-rohman/",
+      "icon": "linkedin",
+      "handle": "in/ahmad-taufiq-rohman"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/rohmantr",
+      "icon": "github",
+      "handle": "rohmantr"
+    },
+    {
+      "label": "X",
+      "url": "https://x.com/XenonXE19",
+      "icon": "x",
+      "handle": "@XenonXE19"
+    }
+  ],
+  "email": "[EMAIL_REDACTED]",
+  "website": "https://rohmantr.dev",
+  "blog": {
+    "url": null,
+    "feed": null,
+    "sitemap": null
+  },
+  "blog_posts": [],
+  "more_projects": [],
+  "honors": [],
+  "projects_auto": {
+    "enabled": true,
+    "limit": 6,
+    "exclude": ["rohmantr", "saga-pattern", "gopsy-backend", "guardai-be", "karcis-be"],
+    "note": "Generator lists recently-pushed own non-fork PUBLIC repos not already featured."
+  },
+  "now": "Building event-driven payment backends in Go and shipping side projects.",
+  "linkedin": {
+    "experience": "https://www.linkedin.com/in/ahmad-taufiq-rohman/details/experience/",
+    "certifications": null
+  },
+  "cv": null,
+  "oss": {
+    "exclude": [],
+    "note": "Public repos never shown on the open-source card."
+  }
+}
