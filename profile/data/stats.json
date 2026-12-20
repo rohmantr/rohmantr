@@ -23,15 +23,15 @@
     },
     {
       "year": 2026,
-      "count": 250
+      "count": 254
     }
   ],
   "prs": {
-    "opened": 380,
-    "merged": 380,
-    "publicOpened": 67,
-    "privateOpened": 313,
-    "repoCount": 20
+    "opened": 68,
+    "merged": 68,
+    "publicOpened": 68,
+    "privateOpened": 0,
+    "repoCount": 7
   },
   "wakatime": null,
   "latestRepo": {
@@ -44,17 +44,17 @@
   "followers": 1,
   "following": 1,
   "allTime": {
-    "contributions": 418,
-    "commits": 528,
-    "prs": 123,
+    "contributions": 422,
+    "commits": 531,
+    "prs": 124,
     "issues": 2,
     "reviews": 0,
     "restricted": 0
   },
   "recent": {
-    "contributions": 304,
-    "commits": 225,
-    "prs": 66,
+    "contributions": 308,
+    "commits": 228,
+    "prs": 67,
     "issues": 1,
     "reviews": 0,
     "restricted": 0,
@@ -1881,13 +1881,13 @@
       },
       {
         "date": "2026-12-20",
-        "contributionCount": 10,
+        "contributionCount": 14,
         "weekday": 0
       }
     ],
     "languageWeights": [
       {
-        "weight": 61,
+        "weight": 64,
         "edges": [
           {
             "size": 109493,
@@ -2068,9 +2068,9 @@
     ]
   },
   "repos": {
-    "total": 61,
+    "total": 30,
     "public": 30,
-    "private": 31,
+    "private": 0,
     "stars": 24,
     "forks": 0,
     "publicLanguages": [
