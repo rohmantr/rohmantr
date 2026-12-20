@@ -2,30 +2,50 @@
   "name": "Ahmad Taufiqurrohman",
   "handle": "rohmantr",
   "headline": "Fullstack Engineer",
-  "tagline": "High-throughput APIs, distributed caching, and cloud systems.",
+  "tagline": "Distributed backends, Redis cache-aside down to 7ms, secure multi-tenant APIs.",
   "location": "Yogyakarta, Indonesia",
-  "summary": "Fullstack engineer building event-driven backends in Go and NestJS, with a focus on Redis caching, idempotent payment flows, and PostgreSQL data modeling.",
+  "summary": "Fullstack engineer building idempotent webhook processors, real-time aggregation queries, and multi-tenant APIs with authentication and RBAC.",
   "availability": "Open to collaboration",
   "current": {
-    "role": "Fullstack Engineer",
-    "company": "Geekgarden",
-    "since": "2023-09"
+    "role": "Software Engineer - Fullstack",
+    "company": "PT Komuri Indonesia Geekgarden",
+    "since": "2025-11"
   },
   "experience": [
     {
-      "role": "Fullstack Engineer",
-      "company": "Geekgarden",
-      "start": "2023-09",
+      "role": "Software Engineer - Fullstack",
+      "company": "PT Komuri Indonesia Geekgarden",
+      "start": "2025-11",
       "end": null,
       "highlights": [
-        "Idempotent webhook and payment engine with Redis distributed locks",
-        "Spatial backends on NestJS + PostGIS with strict RBAC"
+        "Optimized real-time aggregation queries to 7ms via Redis cache-aside",
+        "Idempotent webhook processing with Laravel queues and Redis locks"
+      ]
+    },
+    {
+      "role": "Software Engineer Intern - Fullstack",
+      "company": "PT Ayopay Digital Indonesia",
+      "start": "2025-01",
+      "end": "2025-11",
+      "highlights": [
+        "Session management moved to Redis, cutting API latency by 40-50%",
+        "Next.js dashboards wired to REST APIs for live transaction tracking"
+      ]
+    },
+    {
+      "role": "Software Engineer - Fullstack",
+      "company": "Gopsy - Capstone Project",
+      "start": "2024-06",
+      "end": "2025-06",
+      "highlights": [
+        "Next.js + Express.js/PostgreSQL platform for psychological consultation",
+        "PostGIS geolocation matching patients to nearby clinical psychologists"
       ]
     }
   ],
   "education": [
     {
-      "degree": "Bachelor of Informatics in Informatics Engineering / Computer Science",
+      "degree": "Bachelor of Informatics in Informatics Engineering / Computer Science, GPA 3.56/4.00",
       "school": "Universitas Teknologi Yogyakarta",
       "year": "2021-2025"
     }
@@ -62,16 +82,16 @@
     }
   ],
   "skills": {
-    "languages": ["TypeScript", "Go", "JavaScript", "PHP", "Python", "Dart"],
-    "frameworks": ["NestJS", "Laravel", "React", "Next.js", "Express", "Flutter"],
-    "infra": ["Docker", "Kubernetes", "GitHub Actions", "NGINX", "Redis", "NATS", "Linux"],
-    "databases": ["PostgreSQL", "PostGIS", "MySQL", "Redis", "MongoDB"],
-    "tools": ["Git", "GitHub", "VS Code", "Postman", "Figma", "NPM"]
+    "languages": ["Go", "TypeScript", "JavaScript", "PHP", "Python", "Dart"],
+    "frameworks": ["NestJS", "Express.js", "Laravel", "Next.js", "React", "gRPC & Protobuf"],
+    "infra": ["Docker", "Kubernetes", "AWS Cloud", "GitHub Actions CI/CD", "Redis", "PostGIS", "BullMQ", "Linux"],
+    "databases": ["PostgreSQL", "MySQL", "Redis", "Firebase", "MikroORM / TypeORM"],
+    "tools": ["Git", "GitHub", "VS Code", "Postman", "NPM", "Jest", "Figma"]
   },
   "skillicons": {
-    "dev": "ts,go,nestjs,nodejs,js,php,laravel,react,nextjs,python,dart,flutter,tailwind,prisma",
-    "infra": "docker,kubernetes,githubactions,nginx,redis,linux,git",
-    "tools": "github,vscode,postman,npm,figma"
+    "dev": "go,ts,js,nodejs,express,nestjs,php,laravel,react,nextjs,prisma",
+    "infra": "docker,kubernetes,aws,githubactions,redis,postgres,mysql,nginx,linux",
+    "tools": "git,github,vscode,postman,npm,firebase"
   },
   "socials": [
     {
@@ -115,7 +135,7 @@
     "exclude": ["rohmantr", "saga-pattern", "gopsy-backend", "guardai-be", "karcis-be"],
     "note": "Generator lists recently-pushed own non-fork PUBLIC repos not already featured."
   },
-  "now": "Building event-driven payment backends in Go and shipping side projects.",
+  "now": "Building idempotent payment flows and multi-tenant APIs at Komuri Indonesia Geekgarden.",
   "linkedin": {
     "experience": "https://www.linkedin.com/in/ahmad-taufiq-rohman/details/experience/",
     "certifications": null
