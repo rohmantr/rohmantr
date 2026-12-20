@@ -23,13 +23,13 @@
     },
     {
       "year": 2026,
-      "count": 254
+      "count": 258
     }
   ],
   "prs": {
-    "opened": 68,
-    "merged": 68,
-    "publicOpened": 68,
+    "opened": 69,
+    "merged": 69,
+    "publicOpened": 69,
     "privateOpened": 0,
     "repoCount": 7
   },
@@ -44,17 +44,17 @@
   "followers": 1,
   "following": 1,
   "allTime": {
-    "contributions": 422,
-    "commits": 531,
-    "prs": 124,
+    "contributions": 426,
+    "commits": 534,
+    "prs": 125,
     "issues": 2,
     "reviews": 0,
     "restricted": 0
   },
   "recent": {
-    "contributions": 308,
-    "commits": 228,
-    "prs": 67,
+    "contributions": 312,
+    "commits": 231,
+    "prs": 68,
     "issues": 1,
     "reviews": 0,
     "restricted": 0,
@@ -1881,13 +1881,13 @@
       },
       {
         "date": "2026-12-20",
-        "contributionCount": 14,
+        "contributionCount": 18,
         "weekday": 0
       }
     ],
     "languageWeights": [
       {
-        "weight": 64,
+        "weight": 67,
         "edges": [
           {
             "size": 109493,
