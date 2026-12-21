@@ -61,7 +61,7 @@ export async function graphql(query, variables) {
   if (!res.ok) throw new Error(`GitHub GraphQL HTTP ${res.status}: ${(await res.text()).slice(0, 300)}`);
   const json = await res.json();
   if (json.errors?.length) {
-    if (!json.data || !json.data.user) throw new Error(`GitHub GraphQL errors: ${JSON.stringify(json.errors).slice(0, 500)}`);
+    if (!json.data) throw new Error(`GitHub GraphQL errors: ${JSON.stringify(json.errors).slice(0, 500)}`);
     console.error(`GraphQL partial errors (continuing with partial data): ${JSON.stringify(json.errors).slice(0, 300)}`);
   }
   return json.data;

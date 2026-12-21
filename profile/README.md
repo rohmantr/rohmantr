@@ -19,8 +19,10 @@ Output: `dist/cards/<key>.svg` (loud, theme-independent tiles) or `<key>-{light,
 
 ## Edit the content
 
+- `src/contact.mjs`: `email` and `linkedin` URL. Everything else (the LinkedIn handle, the
+  experience deep link) is derived from these. Leave `email` empty to hide the email tiles.
 - `data/profile.json`: identity, `now`, experience, education, certifications, projects, socials,
-  `skillicons`, `wakatime`, `linkedin` deep links, `cv` (a "Download CV" button appears when set),
+  `skillicons`, `wakatime`, `cv` (a "Download CV" button appears when set),
   `oss.exclude` (public repos never shown on the open-source card).
 - `templates/README.md`: page layout. `<!-- tiles: X -->` expands to every tile in group/key `X`,
   each wrapped in `<a href>`. Every tile must be placed somewhere or the build fails.

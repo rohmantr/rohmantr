@@ -7,31 +7,31 @@
     },
     {
       "year": 2022,
-      "count": 87
+      "count": 61
     },
     {
       "year": 2023,
-      "count": 30
+      "count": 6
     },
     {
       "year": 2024,
-      "count": 25
+      "count": 2
     },
     {
       "year": 2025,
-      "count": 376
+      "count": 97
     },
     {
       "year": 2026,
-      "count": 785
+      "count": 260
     }
   ],
   "prs": {
-    "opened": 69,
-    "merged": 69,
+    "opened": 382,
+    "merged": 382,
     "publicOpened": 69,
-    "privateOpened": 0,
-    "repoCount": 7
+    "privateOpened": 313,
+    "repoCount": 20
   },
   "wakatime": null,
   "latestRepo": {
@@ -44,29 +44,29 @@
   "followers": 1,
   "following": 1,
   "allTime": {
-    "contributions": 1307,
-    "commits": 1635,
-    "prs": 339,
+    "contributions": 428,
+    "commits": 536,
+    "prs": 125,
     "issues": 2,
     "reviews": 0,
     "restricted": 0
   },
   "recent": {
-    "contributions": 845,
-    "commits": 641,
-    "prs": 175,
+    "contributions": 314,
+    "commits": 233,
+    "prs": 68,
     "issues": 1,
     "reviews": 0,
     "restricted": 0,
     "days": [
       {
         "date": "2025-12-21",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 0
       },
       {
         "date": "2025-12-22",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 1
       },
       {
@@ -86,7 +86,7 @@
       },
       {
         "date": "2025-12-26",
-        "contributionCount": 9,
+        "contributionCount": 7,
         "weekday": 5
       },
       {
@@ -101,12 +101,12 @@
       },
       {
         "date": "2025-12-29",
-        "contributionCount": 7,
+        "contributionCount": 6,
         "weekday": 1
       },
       {
         "date": "2025-12-30",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 2
       },
       {
@@ -116,7 +116,7 @@
       },
       {
         "date": "2026-01-01",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 4
       },
       {
@@ -126,17 +126,17 @@
       },
       {
         "date": "2026-01-03",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 6
       },
       {
         "date": "2026-01-04",
-        "contributionCount": 2,
+        "contributionCount": 1,
         "weekday": 0
       },
       {
         "date": "2026-01-05",
-        "contributionCount": 7,
+        "contributionCount": 6,
         "weekday": 1
       },
       {
@@ -151,7 +151,7 @@
       },
       {
         "date": "2026-01-08",
-        "contributionCount": 24,
+        "contributionCount": 0,
         "weekday": 4
       },
       {
@@ -166,12 +166,12 @@
       },
       {
         "date": "2026-01-11",
-        "contributionCount": 4,
+        "contributionCount": 2,
         "weekday": 0
       },
       {
         "date": "2026-01-12",
-        "contributionCount": 2,
+        "contributionCount": 0,
         "weekday": 1
       },
       {
@@ -181,7 +181,7 @@
       },
       {
         "date": "2026-01-14",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 3
       },
       {
@@ -191,7 +191,7 @@
       },
       {
         "date": "2026-01-16",
-        "contributionCount": 2,
+        "contributionCount": 0,
         "weekday": 5
       },
       {
@@ -201,17 +201,17 @@
       },
       {
         "date": "2026-01-18",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 0
       },
       {
         "date": "2026-01-19",
-        "contributionCount": 3,
+        "contributionCount": 1,
         "weekday": 1
       },
       {
         "date": "2026-01-20",
-        "contributionCount": 3,
+        "contributionCount": 1,
         "weekday": 2
       },
       {
@@ -251,12 +251,12 @@
       },
       {
         "date": "2026-01-28",
-        "contributionCount": 2,
+        "contributionCount": 0,
         "weekday": 3
       },
       {
         "date": "2026-01-29",
-        "contributionCount": 2,
+        "contributionCount": 1,
         "weekday": 4
       },
       {
@@ -266,7 +266,7 @@
       },
       {
         "date": "2026-01-31",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 6
       },
       {
@@ -286,12 +286,12 @@
       },
       {
         "date": "2026-02-04",
-        "contributionCount": 4,
+        "contributionCount": 1,
         "weekday": 3
       },
       {
         "date": "2026-02-05",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 4
       },
       {
@@ -306,7 +306,7 @@
       },
       {
         "date": "2026-02-08",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 0
       },
       {
@@ -316,12 +316,12 @@
       },
       {
         "date": "2026-02-10",
-        "contributionCount": 2,
+        "contributionCount": 0,
         "weekday": 2
       },
       {
         "date": "2026-02-11",
-        "contributionCount": 26,
+        "contributionCount": 6,
         "weekday": 3
       },
       {
@@ -341,22 +341,22 @@
       },
       {
         "date": "2026-02-15",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 0
       },
       {
         "date": "2026-02-16",
-        "contributionCount": 20,
+        "contributionCount": 8,
         "weekday": 1
       },
       {
         "date": "2026-02-17",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 2
       },
       {
         "date": "2026-02-18",
-        "contributionCount": 12,
+        "contributionCount": 0,
         "weekday": 3
       },
       {
@@ -366,7 +366,7 @@
       },
       {
         "date": "2026-02-20",
-        "contributionCount": 2,
+        "contributionCount": 0,
         "weekday": 5
       },
       {
@@ -391,7 +391,7 @@
       },
       {
         "date": "2026-02-25",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 3
       },
       {
@@ -406,12 +406,12 @@
       },
       {
         "date": "2026-02-28",
-        "contributionCount": 13,
+        "contributionCount": 9,
         "weekday": 6
       },
       {
         "date": "2026-03-01",
-        "contributionCount": 29,
+        "contributionCount": 27,
         "weekday": 0
       },
       {
@@ -491,7 +491,7 @@
       },
       {
         "date": "2026-03-17",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 2
       },
       {
@@ -531,17 +531,17 @@
       },
       {
         "date": "2026-03-25",
-        "contributionCount": 4,
+        "contributionCount": 0,
         "weekday": 3
       },
       {
         "date": "2026-03-26",
-        "contributionCount": 6,
+        "contributionCount": 0,
         "weekday": 4
       },
       {
         "date": "2026-03-27",
-        "contributionCount": 3,
+        "contributionCount": 0,
         "weekday": 5
       },
       {
@@ -556,7 +556,7 @@
       },
       {
         "date": "2026-03-30",
-        "contributionCount": 5,
+        "contributionCount": 0,
         "weekday": 1
       },
       {
@@ -571,7 +571,7 @@
       },
       {
         "date": "2026-04-02",
-        "contributionCount": 3,
+        "contributionCount": 0,
         "weekday": 4
       },
       {
@@ -601,17 +601,17 @@
       },
       {
         "date": "2026-04-08",
-        "contributionCount": 5,
+        "contributionCount": 0,
         "weekday": 3
       },
       {
         "date": "2026-04-09",
-        "contributionCount": 4,
+        "contributionCount": 0,
         "weekday": 4
       },
       {
         "date": "2026-04-10",
-        "contributionCount": 4,
+        "contributionCount": 0,
         "weekday": 5
       },
       {
@@ -636,7 +636,7 @@
       },
       {
         "date": "2026-04-15",
-        "contributionCount": 4,
+        "contributionCount": 0,
         "weekday": 3
       },
       {
@@ -646,7 +646,7 @@
       },
       {
         "date": "2026-04-17",
-        "contributionCount": 2,
+        "contributionCount": 0,
         "weekday": 5
       },
       {
@@ -661,12 +661,12 @@
       },
       {
         "date": "2026-04-20",
-        "contributionCount": 9,
+        "contributionCount": 0,
         "weekday": 1
       },
       {
         "date": "2026-04-21",
-        "contributionCount": 3,
+        "contributionCount": 0,
         "weekday": 2
       },
       {
@@ -686,7 +686,7 @@
       },
       {
         "date": "2026-04-25",
-        "contributionCount": 2,
+        "contributionCount": 0,
         "weekday": 6
       },
       {
@@ -696,17 +696,17 @@
       },
       {
         "date": "2026-04-27",
-        "contributionCount": 8,
+        "contributionCount": 0,
         "weekday": 1
       },
       {
         "date": "2026-04-28",
-        "contributionCount": 6,
+        "contributionCount": 0,
         "weekday": 2
       },
       {
         "date": "2026-04-29",
-        "contributionCount": 2,
+        "contributionCount": 0,
         "weekday": 3
       },
       {
@@ -736,12 +736,12 @@
       },
       {
         "date": "2026-05-05",
-        "contributionCount": 5,
+        "contributionCount": 3,
         "weekday": 2
       },
       {
         "date": "2026-05-06",
-        "contributionCount": 2,
+        "contributionCount": 1,
         "weekday": 3
       },
       {
@@ -751,7 +751,7 @@
       },
       {
         "date": "2026-05-08",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 5
       },
       {
@@ -766,17 +766,17 @@
       },
       {
         "date": "2026-05-11",
-        "contributionCount": 4,
+        "contributionCount": 1,
         "weekday": 1
       },
       {
         "date": "2026-05-12",
-        "contributionCount": 7,
+        "contributionCount": 1,
         "weekday": 2
       },
       {
         "date": "2026-05-13",
-        "contributionCount": 7,
+        "contributionCount": 1,
         "weekday": 3
       },
       {
@@ -801,22 +801,22 @@
       },
       {
         "date": "2026-05-18",
-        "contributionCount": 35,
+        "contributionCount": 1,
         "weekday": 1
       },
       {
         "date": "2026-05-19",
-        "contributionCount": 88,
+        "contributionCount": 0,
         "weekday": 2
       },
       {
         "date": "2026-05-20",
-        "contributionCount": 14,
+        "contributionCount": 0,
         "weekday": 3
       },
       {
         "date": "2026-05-21",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 4
       },
       {
@@ -921,7 +921,7 @@
       },
       {
         "date": "2026-06-11",
-        "contributionCount": 6,
+        "contributionCount": 1,
         "weekday": 4
       },
       {
@@ -946,7 +946,7 @@
       },
       {
         "date": "2026-06-16",
-        "contributionCount": 3,
+        "contributionCount": 1,
         "weekday": 2
       },
       {
@@ -1061,7 +1061,7 @@
       },
       {
         "date": "2026-07-09",
-        "contributionCount": 2,
+        "contributionCount": 0,
         "weekday": 4
       },
       {
@@ -1231,12 +1231,12 @@
       },
       {
         "date": "2026-08-12",
-        "contributionCount": 28,
+        "contributionCount": 0,
         "weekday": 3
       },
       {
         "date": "2026-08-13",
-        "contributionCount": 26,
+        "contributionCount": 0,
         "weekday": 4
       },
       {
@@ -1246,32 +1246,32 @@
       },
       {
         "date": "2026-08-15",
-        "contributionCount": 2,
+        "contributionCount": 0,
         "weekday": 6
       },
       {
         "date": "2026-08-16",
-        "contributionCount": 8,
+        "contributionCount": 0,
         "weekday": 0
       },
       {
         "date": "2026-08-17",
-        "contributionCount": 6,
+        "contributionCount": 0,
         "weekday": 1
       },
       {
         "date": "2026-08-18",
-        "contributionCount": 21,
+        "contributionCount": 0,
         "weekday": 2
       },
       {
         "date": "2026-08-19",
-        "contributionCount": 6,
+        "contributionCount": 0,
         "weekday": 3
       },
       {
         "date": "2026-08-20",
-        "contributionCount": 5,
+        "contributionCount": 0,
         "weekday": 4
       },
       {
@@ -1281,12 +1281,12 @@
       },
       {
         "date": "2026-08-22",
-        "contributionCount": 6,
+        "contributionCount": 0,
         "weekday": 6
       },
       {
         "date": "2026-08-23",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 0
       },
       {
@@ -1301,7 +1301,7 @@
       },
       {
         "date": "2026-08-26",
-        "contributionCount": 20,
+        "contributionCount": 0,
         "weekday": 3
       },
       {
@@ -1331,7 +1331,7 @@
       },
       {
         "date": "2026-09-01",
-        "contributionCount": 2,
+        "contributionCount": 0,
         "weekday": 2
       },
       {
@@ -1381,7 +1381,7 @@
       },
       {
         "date": "2026-09-11",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 5
       },
       {
@@ -1441,7 +1441,7 @@
       },
       {
         "date": "2026-09-23",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 3
       },
       {
@@ -1471,12 +1471,12 @@
       },
       {
         "date": "2026-09-29",
-        "contributionCount": 40,
+        "contributionCount": 0,
         "weekday": 2
       },
       {
         "date": "2026-09-30",
-        "contributionCount": 8,
+        "contributionCount": 0,
         "weekday": 3
       },
       {
@@ -1821,12 +1821,12 @@
       },
       {
         "date": "2026-12-08",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 2
       },
       {
         "date": "2026-12-09",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 3
       },
       {
@@ -1892,94 +1892,12 @@
     ],
     "languageWeights": [
       {
-        "weight": 97,
-        "edges": [
-          {
-            "size": 269479,
-            "node": {
-              "name": "TypeScript"
-            }
-          },
-          {
-            "size": 6475,
-            "node": {
-              "name": "CSS"
-            }
-          },
-          {
-            "size": 1905,
-            "node": {
-              "name": "JavaScript"
-            }
-          },
-          {
-            "size": 1889,
-            "node": {
-              "name": "Dockerfile"
-            }
-          },
-          {
-            "size": 371,
-            "node": {
-              "name": "HTML"
-            }
-          }
-        ]
-      },
-      {
         "weight": 69,
         "edges": [
           {
             "size": 109121,
             "node": {
               "name": "JavaScript"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 64,
-        "edges": [
-          {
-            "size": 1403501,
-            "node": {
-              "name": "Blade"
-            }
-          },
-          {
-            "size": 797290,
-            "node": {
-              "name": "PHP"
-            }
-          },
-          {
-            "size": 53035,
-            "node": {
-              "name": "JavaScript"
-            }
-          },
-          {
-            "size": 6238,
-            "node": {
-              "name": "CSS"
-            }
-          },
-          {
-            "size": 3748,
-            "node": {
-              "name": "Dockerfile"
-            }
-          },
-          {
-            "size": 3415,
-            "node": {
-              "name": "HTML"
-            }
-          },
-          {
-            "size": 484,
-            "node": {
-              "name": "Shell"
             }
           }
         ]
@@ -2038,46 +1956,6 @@
         ]
       },
       {
-        "weight": 47,
-        "edges": [
-          {
-            "size": 246324,
-            "node": {
-              "name": "TypeScript"
-            }
-          },
-          {
-            "size": 2869,
-            "node": {
-              "name": "Makefile"
-            }
-          },
-          {
-            "size": 1057,
-            "node": {
-              "name": "Dockerfile"
-            }
-          },
-          {
-            "size": 295,
-            "node": {
-              "name": "Shell"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 45,
-        "edges": [
-          {
-            "size": 3012,
-            "node": {
-              "name": "Python"
-            }
-          }
-        ]
-      },
-      {
         "weight": 40,
         "edges": [
           {
@@ -2101,76 +1979,6 @@
         ]
       },
       {
-        "weight": 38,
-        "edges": [
-          {
-            "size": 474693,
-            "node": {
-              "name": "TypeScript"
-            }
-          },
-          {
-            "size": 1214,
-            "node": {
-              "name": "HTML"
-            }
-          },
-          {
-            "size": 1071,
-            "node": {
-              "name": "Dockerfile"
-            }
-          },
-          {
-            "size": 1044,
-            "node": {
-              "name": "CSS"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 37,
-        "edges": [
-          {
-            "size": 243991,
-            "node": {
-              "name": "TypeScript"
-            }
-          },
-          {
-            "size": 109162,
-            "node": {
-              "name": "Vue"
-            }
-          },
-          {
-            "size": 8346,
-            "node": {
-              "name": "CSS"
-            }
-          },
-          {
-            "size": 2776,
-            "node": {
-              "name": "Makefile"
-            }
-          },
-          {
-            "size": 1375,
-            "node": {
-              "name": "JavaScript"
-            }
-          },
-          {
-            "size": 1331,
-            "node": {
-              "name": "Dockerfile"
-            }
-          }
-        ]
-      },
-      {
         "weight": 36,
         "edges": [
           {
@@ -2189,29 +1997,6 @@
             "size": 479,
             "node": {
               "name": "Dockerfile"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 28,
-        "edges": [
-          {
-            "size": 97743,
-            "node": {
-              "name": "TypeScript"
-            }
-          },
-          {
-            "size": 4624,
-            "node": {
-              "name": "CSS"
-            }
-          },
-          {
-            "size": 374,
-            "node": {
-              "name": "JavaScript"
             }
           }
         ]
@@ -2258,86 +2043,6 @@
         ]
       },
       {
-        "weight": 20,
-        "edges": [
-          {
-            "size": 14708,
-            "node": {
-              "name": "Go"
-            }
-          },
-          {
-            "size": 687,
-            "node": {
-              "name": "Makefile"
-            }
-          },
-          {
-            "size": 519,
-            "node": {
-              "name": "Shell"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 16,
-        "edges": [
-          {
-            "size": 111510,
-            "node": {
-              "name": "TypeScript"
-            }
-          },
-          {
-            "size": 1637,
-            "node": {
-              "name": "JavaScript"
-            }
-          },
-          {
-            "size": 706,
-            "node": {
-              "name": "Dockerfile"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 8,
-        "edges": [
-          {
-            "size": 14672,
-            "node": {
-              "name": "Go"
-            }
-          },
-          {
-            "size": 380,
-            "node": {
-              "name": "Dockerfile"
-            }
-          },
-          {
-            "size": 349,
-            "node": {
-              "name": "Makefile"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 3,
-        "edges": [
-          {
-            "size": 320,
-            "node": {
-              "name": "TypeScript"
-            }
-          }
-        ]
-      },
-      {
         "weight": 3,
         "edges": [
           {
@@ -2355,104 +2060,15 @@
         ]
       },
       {
-        "weight": 2,
+        "weight": 3,
         "edges": [
           {
-            "size": 299231,
+            "size": 320,
             "node": {
               "name": "TypeScript"
             }
-          },
-          {
-            "size": 9348,
-            "node": {
-              "name": "CSS"
-            }
-          },
-          {
-            "size": 325,
-            "node": {
-              "name": "JavaScript"
-            }
           }
         ]
-      },
-      {
-        "weight": 2,
-        "edges": [
-          {
-            "size": 217072,
-            "node": {
-              "name": "TypeScript"
-            }
-          },
-          {
-            "size": 2263,
-            "node": {
-              "name": "Makefile"
-            }
-          },
-          {
-            "size": 441,
-            "node": {
-              "name": "JavaScript"
-            }
-          },
-          {
-            "size": 387,
-            "node": {
-              "name": "Dockerfile"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 1,
-        "edges": [
-          {
-            "size": 2553,
-            "node": {
-              "name": "TypeScript"
-            }
-          },
-          {
-            "size": 899,
-            "node": {
-              "name": "JavaScript"
-            }
-          },
-          {
-            "size": 645,
-            "node": {
-              "name": "Dockerfile"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 1,
-        "edges": []
-      },
-      {
-        "weight": 1,
-        "edges": [
-          {
-            "size": 38865,
-            "node": {
-              "name": "Python"
-            }
-          },
-          {
-            "size": 704,
-            "node": {
-              "name": "Mako"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 1,
-        "edges": []
       }
     ]
   },

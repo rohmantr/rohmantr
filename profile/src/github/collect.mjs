@@ -1,6 +1,6 @@
 // Collects a normalized stats snapshot from the GitHub GraphQL API + blog posts from ilramdhan.dev.
 import { graphql, fetchWithRetry } from "./client.mjs";
-import { USER_META, CONTRIB_YEAR, CONTRIB_RECENT, REPOS_PAGE, REPO_META, CONTRIB_TOTAL, TOTAL_PRS } from "./queries.mjs";
+import { USER_META, CONTRIB_YEAR, CONTRIB_RECENT, REPOS_PAGE, REPO_META, CONTRIB_TOTAL, PR_COUNT, PR_REPOS } from "./queries.mjs";
 
 const iso = (d) => d.toISOString();
 
@@ -204,21 +204,19 @@ export async function collectYearly(login, createdAt, now) {
   return out;
 }
 
-// Every PR the user authored: public and private repos, counts only, no repo names.
+// Every PR the user authored: public and private repos, counts only, no repo names. Totals come from
+// search counts (index-wide, so a repo the token can't open still counts) rather than node fields.
 export async function collectPrs(login) {
   const q = `is:pr author:${login}`;
-  let cursor = null, opened = 0, merged = 0, publicOpened = 0, privateOpened = 0;
+  const count = async (extra) => (await graphql(PR_COUNT, { q: extra ? `${q} ${extra}` : q })).search.issueCount;
+  const [opened, merged, publicOpened, privateOpened] = await Promise.all([
+    count(), count("is:merged"), count("is:public"), count("is:private"),
+  ]);
+  let cursor = null;
   const repos = new Set();
   for (let page = 0; page < 10; page++) { // search API caps at 1000 results
-    const s = (await graphql(TOTAL_PRS, { q, cursor })).search;
-    for (const n of s.nodes) {
-      if (!n?.repository) continue;
-      opened++;
-      if (n.merged) merged++;
-      if (n.repository.isPrivate) privateOpened++;
-      else publicOpened++;
-      if (n.repository.databaseId) repos.add(n.repository.databaseId);
-    }
+    const s = (await graphql(PR_REPOS, { q, cursor })).search;
+    for (const n of s.nodes) if (n?.repository?.databaseId) repos.add(n.repository.databaseId); // null = not visible
     if (!s.pageInfo.hasNextPage) break;
     cursor = s.pageInfo.endCursor;
   }

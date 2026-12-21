@@ -51,7 +51,7 @@ function draw(profile) {
   // meta line pinned to the bottom with the same 40px margin as the top
   const metaY = h - P + 4;
   let x = P;
-  [profile.location, profile.website.replace(/^https?:\/\//, ""), profile.email].forEach((it, i) => {
+  [profile.location, profile.website.replace(/^https?:\/\//, ""), profile.email].filter(Boolean).forEach((it, i) => {
     if (i) { b += anim(`<circle cx="${x + 7}" cy="${metaY - 4}" r="2" fill="${C.accent}"/>`, "fade"); x += 22; }
     b += anim(text(x, metaY, it, { f: "mono", size: 12, fill: C.sub }), "fade");
     x += width(it, "mono", 12) + 6;

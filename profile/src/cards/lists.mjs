@@ -144,6 +144,7 @@ export function tiles(ctx) {
 
   out.push(header("connect", "Connect", "say hi anywhere", "connect"));
   profile.socials.forEach((s) => out.push({ key: `social-${s.icon}`, slot: "quarter", group: "socials", href: s.url, alt: s.label, draw: (t) => socialTile(s, t) }));
-  out.push({ key: "social-email", slot: "quarter", group: "socials", href: `mailto:${profile.email}`, alt: "Email", draw: (t) => socialTile({ label: "Email", icon: "email", handle: profile.email }, t) });
+  if (profile.email)
+    out.push({ key: "social-email", slot: "quarter", group: "socials", href: `mailto:${profile.email}`, alt: "Email", draw: (t) => socialTile({ label: "Email", icon: "email", handle: profile.email }, t) });
   return out;
 }
