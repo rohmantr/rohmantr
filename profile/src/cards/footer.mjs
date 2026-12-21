@@ -13,14 +13,14 @@ const SOCIAL = JSON.parse(readFileSync(new URL("../../assets/icons/socials.json"
 export function tiles({ profile }) {
   const li = profile.socials.find((s) => s.icon === "linkedin")?.url;
   const buttons = [
-    ["email", "Email me", `mailto:${profile.email}`, true],
+    profile.email && ["email", "Email me", `mailto:${profile.email}`, true],
     ["website", "Website", profile.website],
     ["linkedin", "LinkedIn", li],
     profile.cv && ["cv", "Download CV", profile.cv],
   ].filter((b) => b && b[2]);
   const slot = buttons.length === 4 ? "quarter" : "third";
   return [
-    { key: "footer", slot: "full", href: `mailto:${profile.email}`, alt: "Let's build something together", draw: () => draw(profile) },
+    { key: "footer", slot: "full", href: profile.email ? `mailto:${profile.email}` : profile.website, alt: "Let's build something together", draw: () => draw(profile) },
     ...buttons.map(([ic, lab, href, primary]) => ({ key: `cta-${ic}`, slot, group: "cta", href, alt: lab, draw: () => button(ic, lab, primary, slot) })),
   ];
 }
@@ -31,7 +31,8 @@ function draw(profile) {
   const s = fit("Let's build something", "display", 76, 640);
   b += anim(text(P - 4, P + 30 + s * 0.8, "Let's build something", { f: "display", size: s, fill: C.fg }), "rise");
   b += anim(text(P - 4, P + 30 + s * 0.8 + s * 0.95, "together.", { f: "display", size: s, fill: C.accent }), "rise");
-  b += anim(text(P, h - P + 4, `${profile.email}  ·  ${profile.website.replace(/^https?:\/\//, "")}`, { f: "mono", size: 12.5, fill: C.sub }), "fade");
+  const contact = [profile.email, profile.website.replace(/^https?:\/\//, "")].filter(Boolean).join("  ·  ");
+  b += anim(text(P, h - P + 4, contact, { f: "mono", size: 12.5, fill: C.sub }), "fade");
   b += anim(text(w - P, h - P + 4, "Auto-updated daily via GitHub Actions", { f: "mono", size: 10.5, fill: "#8C8A84", anchor: "end" }), "fade");
   const decor =
     deco(shapes.blob(w - 130, 110, 160, PAL.blue, 0.65), "fade", 0) +

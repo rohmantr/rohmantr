@@ -11,7 +11,7 @@ export function validateProfile(p) {
   str(p.headline, "headline");
   str(p.tagline, "tagline");
   str(p.location, "location");
-  str(p.email, "email");
+  if (p.email != null) str(p.email, "email");
   str(p.availability, "availability");
   if (!p.current || typeof p.current !== "object") fail("current", "expected object");
   str(p.current.role, "current.role");

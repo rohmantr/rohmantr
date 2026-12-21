@@ -63,12 +63,14 @@ export const CONTRIB_TOTAL = `query($login:String!,$from:DateTime!,$to:DateTime!
   user(login:$login){contributionsCollection(from:$from,to:$to){contributionCalendar{totalContributions}}}
 }`;
 
-// Every PR the user authored, public and private repos alike (for the pull-request card).
-// Only aggregate counts are returned; repo names are never collected.
-export const TOTAL_PRS = `query($q:String!,$cursor:String){
+// Count-only search: survives orgs that block repo access, so PR totals never silently drop.
+export const PR_COUNT = `query($q:String!){search(query:$q,type:ISSUE,first:1){issueCount}}`;
+
+// Authored PRs by repository, count-only (for "across N projects"). Repo names are never collected.
+// Nodes the token cannot see come back null and are skipped rather than failing the whole page.
+export const PR_REPOS = `query($q:String!,$cursor:String){
   search(query:$q,type:ISSUE,first:100,after:$cursor){
-    issueCount
     pageInfo{hasNextPage endCursor}
-    nodes{... on PullRequest{merged repository{databaseId isPrivate}}}
+    nodes{... on PullRequest{repository{databaseId}}}
   }
 }`;

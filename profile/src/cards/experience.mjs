@@ -16,29 +16,26 @@ const months = (ym) => Number(ym.slice(0, 4)) * 12 + Number(ym.slice(5, 7));
 function draw(profile, t, asOf = "2026-01") {
   const w = W.half, h = ROW_H, P = R.pad + 8;
   const acc = accentText("experience", t);
-  // the one loud element: total years as a display number in the accent colour
-  const first = Math.min(...profile.experience.map((e) => months(e.start)));
-  const yrs = Math.max(1, Math.floor((months(asOf) - first) / 12));
+  // the one loud element: total across all roles, so it grows with the list itself
+  const now = months(asOf);
+  const covered = new Set();
+  for (const e of profile.experience) for (let m = months(e.start); m < (e.end ? months(e.end) : now); m++) covered.add(m);
+  const yrs = Math.max(1, Math.floor(covered.size / 12));
   let b = anim(label(P, P + 14, "Experience", { fill: t.muted }), "rise");
   b += anim(text(w - P, P + 52, `${yrs}+`, { f: "display", size: 56, fill: acc, anchor: "end" }), "pop");
   b += anim(label(w - P, P + 70, "years building", { fill: t.faint, size: 9.5, anchor: "end" }), "fade");
 
   const items = profile.experience.slice(0, MAX);
+  const rowH = 70;
   let y = P + 92;
   const lineX = P + 6;
   const tops = [];
   items.forEach((e, i) => {
-    const hl = (e.highlights || []).slice(0, 2);
-    const rowH = 64 + hl.length * 21 + 18;
     tops.push(y);
-    const tx = P + 28, tw = w - tx - P;
-    let c = text(tx, 0, truncate(e.role, "display", 19, tw), { f: "display", size: 19, fill: t.text });
-    c += text(tx, 22, truncate(e.company, "regular", 13, tw), { f: "regular", size: 13, fill: t.muted });
+    const tx = P + 28;
+    let c = text(tx, 0, truncate(e.role, "display", 19, w - tx - P), { f: "display", size: 19, fill: t.text });
+    c += text(tx, 22, truncate(e.company, "regular", 13, w - tx - P), { f: "regular", size: 13, fill: t.muted });
     c += label(tx, 42, `${fmtYM(e.start)} — ${e.end ? fmtYM(e.end) : "now"}`, { fill: e.end ? t.faint : acc, size: 10 });
-    hl.forEach((s, j) => {
-      c += `<circle cx="${tx + 3}" cy="${60 + j * 21}" r="1.6" fill="${t.faint}"/>`;
-      c += text(tx + 12, 64 + j * 21, truncate(s, "regular", 12.5, tw - 12), { f: "regular", size: 12.5, fill: t.muted });
-    });
     b += anim(c, "rise", 0, y);
     y += rowH;
   });

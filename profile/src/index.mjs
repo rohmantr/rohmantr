@@ -10,6 +10,7 @@ import { THEMES } from "./render/theme.mjs";
 import { allTiles } from "./cards/index.mjs";
 import { derive } from "./stats/derive.mjs";
 import { validateProfile } from "./stats/validate.mjs";
+import { withContact } from "./contact.mjs";
 import { renderReadme } from "./readme.mjs";
 import { loadStackIcons } from "./icons.mjs";
 
@@ -26,7 +27,7 @@ async function readSnapshot() {
   try { return JSON.parse(await readFile(SNAPSHOT, "utf8")); } catch { return null; }
 }
 
-const profile = validateProfile(JSON.parse(await readFile(path.join(DATA, "profile.json"), "utf8")));
+const profile = validateProfile(withContact(JSON.parse(await readFile(path.join(DATA, "profile.json"), "utf8"))));
 
 let snapshot = null;
 if (OFFLINE) {
