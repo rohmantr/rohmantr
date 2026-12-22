@@ -23,13 +23,13 @@
     },
     {
       "year": 2026,
-      "count": 787
+      "count": 789
     }
   ],
   "prs": {
-    "opened": 382,
-    "merged": 382,
-    "publicOpened": 69,
+    "opened": 384,
+    "merged": 384,
+    "publicOpened": 71,
     "privateOpened": 313,
     "repoCount": 14
   },
@@ -44,26 +44,21 @@
   "followers": 1,
   "following": 1,
   "allTime": {
-    "contributions": 1309,
-    "commits": 1637,
-    "prs": 339,
+    "contributions": 1311,
+    "commits": 1636,
+    "prs": 341,
     "issues": 2,
     "reviews": 0,
     "restricted": 0
   },
   "recent": {
-    "contributions": 847,
-    "commits": 643,
-    "prs": 175,
+    "contributions": 848,
+    "commits": 642,
+    "prs": 177,
     "issues": 1,
     "reviews": 0,
     "restricted": 0,
     "days": [
-      {
-        "date": "2025-12-21",
-        "contributionCount": 1,
-        "weekday": 0
-      },
       {
         "date": "2025-12-22",
         "contributionCount": 1,
@@ -1888,6 +1883,11 @@
         "date": "2026-12-21",
         "contributionCount": 3,
         "weekday": 1
+      },
+      {
+        "date": "2026-12-22",
+        "contributionCount": 2,
+        "weekday": 2
       }
     ],
     "languageWeights": [
@@ -1930,7 +1930,7 @@
         "weight": 71,
         "edges": [
           {
-            "size": 109121,
+            "size": 110300,
             "node": {
               "name": "JavaScript"
             }
@@ -2067,7 +2067,7 @@
         ]
       },
       {
-        "weight": 45,
+        "weight": 44,
         "edges": [
           {
             "size": 3012,
@@ -2841,7 +2841,7 @@
         "weight": 1,
         "edges": [
           {
-            "size": 109121,
+            "size": 110300,
             "node": {
               "name": "JavaScript"
             }
@@ -3007,7 +3007,7 @@
       "stars": 0,
       "forks": 0,
       "language": "Go",
-      "pushedAt": "2026-12-18T06:25:15Z"
+      "pushedAt": "2026-12-22T07:38:00Z"
     },
     "rohmantr/gopsy-backend": {
       "stars": 1,
