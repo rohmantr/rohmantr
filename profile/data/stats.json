@@ -45,25 +45,20 @@
   "following": 1,
   "allTime": {
     "contributions": 1312,
-    "commits": 1635,
-    "prs": 342,
+    "commits": 1630,
+    "prs": 340,
     "issues": 2,
     "reviews": 0,
     "restricted": 0
   },
   "recent": {
-    "contributions": 848,
-    "commits": 641,
-    "prs": 178,
+    "contributions": 840,
+    "commits": 636,
+    "prs": 176,
     "issues": 1,
     "reviews": 0,
     "restricted": 0,
     "days": [
-      {
-        "date": "2025-12-25",
-        "contributionCount": 8,
-        "weekday": 4
-      },
       {
         "date": "2025-12-26",
         "contributionCount": 9,
@@ -1888,6 +1883,11 @@
         "date": "2026-12-25",
         "contributionCount": 0,
         "weekday": 5
+      },
+      {
+        "date": "2026-12-26",
+        "contributionCount": 0,
+        "weekday": 6
       }
     ],
     "languageWeights": [
@@ -1985,7 +1985,7 @@
         ]
       },
       {
-        "weight": 56,
+        "weight": 51,
         "edges": [
           {
             "size": 130414,
