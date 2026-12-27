@@ -44,31 +44,21 @@
   "followers": 1,
   "following": 1,
   "allTime": {
-    "contributions": 1312,
-    "commits": 1630,
-    "prs": 340,
+    "contributions": 1313,
+    "commits": 1623,
+    "prs": 338,
     "issues": 2,
     "reviews": 0,
     "restricted": 0
   },
   "recent": {
-    "contributions": 840,
-    "commits": 636,
-    "prs": 176,
+    "contributions": 831,
+    "commits": 629,
+    "prs": 174,
     "issues": 1,
     "reviews": 0,
     "restricted": 0,
     "days": [
-      {
-        "date": "2025-12-26",
-        "contributionCount": 9,
-        "weekday": 5
-      },
-      {
-        "date": "2025-12-27",
-        "contributionCount": 1,
-        "weekday": 6
-      },
       {
         "date": "2025-12-28",
         "contributionCount": 0,
@@ -1888,6 +1878,11 @@
         "date": "2026-12-26",
         "contributionCount": 0,
         "weekday": 6
+      },
+      {
+        "date": "2026-12-27",
+        "contributionCount": 0,
+        "weekday": 0
       }
     ],
     "languageWeights": [
@@ -1985,7 +1980,36 @@
         ]
       },
       {
-        "weight": 51,
+        "weight": 47,
+        "edges": [
+          {
+            "size": 246324,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 2869,
+            "node": {
+              "name": "Makefile"
+            }
+          },
+          {
+            "size": 1057,
+            "node": {
+              "name": "Dockerfile"
+            }
+          },
+          {
+            "size": 295,
+            "node": {
+              "name": "Shell"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 46,
         "edges": [
           {
             "size": 130414,
@@ -2038,36 +2062,7 @@
         ]
       },
       {
-        "weight": 47,
-        "edges": [
-          {
-            "size": 246324,
-            "node": {
-              "name": "TypeScript"
-            }
-          },
-          {
-            "size": 2869,
-            "node": {
-              "name": "Makefile"
-            }
-          },
-          {
-            "size": 1057,
-            "node": {
-              "name": "Dockerfile"
-            }
-          },
-          {
-            "size": 295,
-            "node": {
-              "name": "Shell"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 43,
+        "weight": 41,
         "edges": [
           {
             "size": 3012,
