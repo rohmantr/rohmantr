@@ -44,16 +44,16 @@
   "followers": 1,
   "following": 1,
   "allTime": {
-    "contributions": 1313,
-    "commits": 1623,
+    "contributions": 1312,
+    "commits": 1622,
     "prs": 338,
     "issues": 2,
     "reviews": 0,
     "restricted": 0
   },
   "recent": {
-    "contributions": 831,
-    "commits": 629,
+    "contributions": 830,
+    "commits": 628,
     "prs": 174,
     "issues": 1,
     "reviews": 0,
@@ -1883,6 +1883,11 @@
         "date": "2026-12-27",
         "contributionCount": 0,
         "weekday": 0
+      },
+      {
+        "date": "2026-12-28",
+        "contributionCount": 0,
+        "weekday": 1
       }
     ],
     "languageWeights": [
@@ -1936,13 +1941,13 @@
         "weight": 64,
         "edges": [
           {
-            "size": 1403501,
+            "size": 1406691,
             "node": {
               "name": "Blade"
             }
           },
           {
-            "size": 797290,
+            "size": 874274,
             "node": {
               "name": "PHP"
             }
@@ -1960,7 +1965,7 @@
             }
           },
           {
-            "size": 3748,
+            "size": 4459,
             "node": {
               "name": "Dockerfile"
             }
@@ -1972,7 +1977,7 @@
             }
           },
           {
-            "size": 484,
+            "size": 683,
             "node": {
               "name": "Shell"
             }
@@ -2009,7 +2014,7 @@
         ]
       },
       {
-        "weight": 46,
+        "weight": 45,
         "edges": [
           {
             "size": 130414,
