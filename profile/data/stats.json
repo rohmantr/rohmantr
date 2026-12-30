@@ -45,25 +45,20 @@
   "following": 1,
   "allTime": {
     "contributions": 1312,
-    "commits": 1622,
-    "prs": 338,
+    "commits": 1616,
+    "prs": 337,
     "issues": 2,
     "reviews": 0,
     "restricted": 0
   },
   "recent": {
-    "contributions": 830,
-    "commits": 628,
-    "prs": 174,
+    "contributions": 823,
+    "commits": 622,
+    "prs": 173,
     "issues": 1,
     "reviews": 0,
     "restricted": 0,
     "days": [
-      {
-        "date": "2025-12-29",
-        "contributionCount": 7,
-        "weekday": 1
-      },
       {
         "date": "2025-12-30",
         "contributionCount": 1,
@@ -1888,6 +1883,11 @@
         "date": "2026-12-29",
         "contributionCount": 0,
         "weekday": 2
+      },
+      {
+        "date": "2026-12-30",
+        "contributionCount": 0,
+        "weekday": 3
       }
     ],
     "languageWeights": [
@@ -2014,7 +2014,7 @@
         ]
       },
       {
-        "weight": 45,
+        "weight": 40,
         "edges": [
           {
             "size": 130414,
@@ -2067,17 +2067,6 @@
         ]
       },
       {
-        "weight": 41,
-        "edges": [
-          {
-            "size": 3012,
-            "node": {
-              "name": "Python"
-            }
-          }
-        ]
-      },
-      {
         "weight": 40,
         "edges": [
           {
@@ -2096,6 +2085,17 @@
             "size": 479,
             "node": {
               "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 40,
+        "edges": [
+          {
+            "size": 3012,
+            "node": {
+              "name": "Python"
             }
           }
         ]
