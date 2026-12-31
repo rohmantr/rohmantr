@@ -27,10 +27,10 @@
     }
   ],
   "prs": {
-    "opened": 388,
-    "merged": 387,
+    "opened": 389,
+    "merged": 388,
     "publicOpened": 72,
-    "privateOpened": 316,
+    "privateOpened": 317,
     "repoCount": 14
   },
   "wakatime": null,
@@ -45,25 +45,20 @@
   "following": 1,
   "allTime": {
     "contributions": 1312,
-    "commits": 1616,
+    "commits": 1615,
     "prs": 337,
     "issues": 2,
     "reviews": 0,
     "restricted": 0
   },
   "recent": {
-    "contributions": 823,
-    "commits": 622,
+    "contributions": 822,
+    "commits": 621,
     "prs": 173,
     "issues": 1,
     "reviews": 0,
     "restricted": 0,
     "days": [
-      {
-        "date": "2025-12-30",
-        "contributionCount": 1,
-        "weekday": 2
-      },
       {
         "date": "2025-12-31",
         "contributionCount": 32,
@@ -1888,6 +1883,11 @@
         "date": "2026-12-30",
         "contributionCount": 0,
         "weekday": 3
+      },
+      {
+        "date": "2026-12-31",
+        "contributionCount": 0,
+        "weekday": 4
       }
     ],
     "languageWeights": [
@@ -1947,13 +1947,13 @@
             }
           },
           {
-            "size": 874274,
+            "size": 889440,
             "node": {
               "name": "PHP"
             }
           },
           {
-            "size": 53035,
+            "size": 55668,
             "node": {
               "name": "JavaScript"
             }
@@ -2090,7 +2090,7 @@
         ]
       },
       {
-        "weight": 40,
+        "weight": 39,
         "edges": [
           {
             "size": 3012,
