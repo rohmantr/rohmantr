@@ -24,6 +24,10 @@
     {
       "year": 2026,
       "count": 790
+    },
+    {
+      "year": 2027,
+      "count": 0
     }
   ],
   "prs": {
@@ -45,25 +49,20 @@
   "following": 1,
   "allTime": {
     "contributions": 1312,
-    "commits": 1615,
-    "prs": 337,
+    "commits": 1596,
+    "prs": 324,
     "issues": 2,
     "reviews": 0,
     "restricted": 0
   },
   "recent": {
-    "contributions": 822,
-    "commits": 621,
-    "prs": 173,
+    "contributions": 790,
+    "commits": 602,
+    "prs": 160,
     "issues": 1,
     "reviews": 0,
     "restricted": 0,
     "days": [
-      {
-        "date": "2025-12-31",
-        "contributionCount": 32,
-        "weekday": 3
-      },
       {
         "date": "2026-01-01",
         "contributionCount": 1,
@@ -1888,6 +1887,11 @@
         "date": "2026-12-31",
         "contributionCount": 0,
         "weekday": 4
+      },
+      {
+        "date": "2027-01-01",
+        "contributionCount": 0,
+        "weekday": 5
       }
     ],
     "languageWeights": [
@@ -2009,59 +2013,6 @@
             "size": 295,
             "node": {
               "name": "Shell"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 40,
-        "edges": [
-          {
-            "size": 130414,
-            "node": {
-              "name": "Go"
-            }
-          },
-          {
-            "size": 4675,
-            "node": {
-              "name": "Shell"
-            }
-          },
-          {
-            "size": 4247,
-            "node": {
-              "name": "Vue"
-            }
-          },
-          {
-            "size": 2177,
-            "node": {
-              "name": "TypeScript"
-            }
-          },
-          {
-            "size": 1981,
-            "node": {
-              "name": "Makefile"
-            }
-          },
-          {
-            "size": 516,
-            "node": {
-              "name": "CSS"
-            }
-          },
-          {
-            "size": 412,
-            "node": {
-              "name": "Dockerfile"
-            }
-          },
-          {
-            "size": 340,
-            "node": {
-              "name": "HTML"
             }
           }
         ]
@@ -2253,6 +2204,59 @@
             "size": 723,
             "node": {
               "name": "Makefile"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 21,
+        "edges": [
+          {
+            "size": 130414,
+            "node": {
+              "name": "Go"
+            }
+          },
+          {
+            "size": 4675,
+            "node": {
+              "name": "Shell"
+            }
+          },
+          {
+            "size": 4247,
+            "node": {
+              "name": "Vue"
+            }
+          },
+          {
+            "size": 2177,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 1981,
+            "node": {
+              "name": "Makefile"
+            }
+          },
+          {
+            "size": 516,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 412,
+            "node": {
+              "name": "Dockerfile"
+            }
+          },
+          {
+            "size": 340,
+            "node": {
+              "name": "HTML"
             }
           }
         ]
