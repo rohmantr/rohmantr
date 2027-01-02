@@ -49,25 +49,20 @@
   "following": 1,
   "allTime": {
     "contributions": 1312,
-    "commits": 1596,
+    "commits": 1595,
     "prs": 324,
     "issues": 2,
     "reviews": 0,
     "restricted": 0
   },
   "recent": {
-    "contributions": 790,
-    "commits": 602,
+    "contributions": 789,
+    "commits": 601,
     "prs": 160,
     "issues": 1,
     "reviews": 0,
     "restricted": 0,
     "days": [
-      {
-        "date": "2026-01-01",
-        "contributionCount": 1,
-        "weekday": 4
-      },
       {
         "date": "2026-01-02",
         "contributionCount": 25,
@@ -1892,6 +1887,11 @@
         "date": "2027-01-01",
         "contributionCount": 0,
         "weekday": 5
+      },
+      {
+        "date": "2027-01-02",
+        "contributionCount": 0,
+        "weekday": 6
       }
     ],
     "languageWeights": [
@@ -2041,17 +2041,6 @@
         ]
       },
       {
-        "weight": 39,
-        "edges": [
-          {
-            "size": 3012,
-            "node": {
-              "name": "Python"
-            }
-          }
-        ]
-      },
-      {
         "weight": 38,
         "edges": [
           {
@@ -2076,6 +2065,17 @@
             "size": 1044,
             "node": {
               "name": "CSS"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 38,
+        "edges": [
+          {
+            "size": 3012,
+            "node": {
+              "name": "Python"
             }
           }
         ]
